@@ -19,7 +19,7 @@ function Header() {
       
       <div className="max-w-6xl mx-auto flex justify-between items-center">
 
-          <h1 className="text-xl font-bold items-center">Gestion</h1>
+          <h1 className="absolute left-1/2 -translate-x-1/2 text-xl font-bold">Gestion</h1>
          
         
 
