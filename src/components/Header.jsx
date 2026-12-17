@@ -17,7 +17,7 @@ function Header() {
     //Le code se met dedans
     <header className="text-white p-4" style={{backgroundImage: "url('/Fond_Header.png')",backgroundSize: 'cover',backgroundPosition: 'center',}}>
       
-      <div className="max-w-6xl mx-auto flex justify-between items-center">
+      <div className="relative max-w-6xl mx-auto flex justify-end items-center">
 
           <h1 className="absolute left-1/2 -translate-x-1/2 text-xl font-bold">Gestion</h1>
          
