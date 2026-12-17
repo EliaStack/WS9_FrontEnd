@@ -19,7 +19,7 @@ function Header() {
       <div className="max-w-6xl mx-auto flex justify-between items-center">
         <div>
           <h1 className="text-xl font-bold">Gestion</h1>
-            <img src="./public/Fond_Header.png" alt="Fonc Clarios" />
+            <img src="/Fond_Header.png" alt="Fond Clarios" />
         </div>
         
 
