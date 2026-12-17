@@ -15,12 +15,12 @@ function Header() {
 
   return (
     //Le code se met dedans
-    <header className="bg-blue-700 text-white p-4">
+    <header className="text-white p-4" style={{backgroundImage: "url('/Fond_Header.png')",backgroundSize: 'cover',backgroundPosition: 'center',}}>
+      
       <div className="max-w-6xl mx-auto flex justify-between items-center">
-        <div>
+
           <h1 className="text-xl font-bold">Gestion</h1>
-            <img src="/Fond_Header.png" alt="Fond Clarios" />
-        </div>
+         
         
 
         {/* Bouton hamburger : visible uniquement sur mobile */}
