@@ -17,7 +17,11 @@ function Header() {
     //Le code se met dedans
     <header className="bg-blue-700 text-white p-4">
       <div className="max-w-6xl mx-auto flex justify-between items-center">
-        <h1 className="text-xl font-bold">TaskManager</h1>
+        <div>
+          <h1 className="text-xl font-bold">Gestion</h1>
+            <img src="./public/Fond_Header.png" alt="Fonc Clarios" />
+        </div>
+        
 
         {/* Bouton hamburger : visible uniquement sur mobile */}
         <button
